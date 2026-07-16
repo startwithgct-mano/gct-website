@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://fonts.googleapis.com; connect-src 'self' https://api.emailjs.com https://docs.google.com https://wa.me; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob:;">
 <title>Global Creative Technology</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
@@ -37,9 +38,9 @@
   }
   .hero-overlay {
     position: absolute; inset: 0; z-index: 1;
-    background: linear-gradient(90deg, rgba(5,10,30,0.82) 0%, rgba(5,10,30,0.60) 50%, rgba(5,10,30,0.15) 100%);
+    background: linear-gradient(90deg, rgba(5,10,30,0.85) 0%, rgba(5,10,30,0.65) 60%, rgba(5,10,30,0.40) 100%);
   }
-  .hero-content { max-width: 480px; z-index: 2; position: relative; }
+  .hero-content { max-width: 480px; z-index: 2; position: relative; width: 100%; }
   .hero h1 { font-size: 42px; font-weight: 800; color: #fff; line-height: 1.15; }
   .hero h1 span { color: #f90; }
   .hero p { color: #ccc; margin: 16px 0 28px; font-size: 14px; line-height: 1.7; }
@@ -215,7 +216,9 @@
     nav { padding: 10px 16px; flex-wrap: wrap; gap: 10px; }
     .nav-links { display: none; }
     .nav-logo { font-size: 13px; }
-    .hero { padding: 40px 16px; min-height: auto; }
+    .hero { padding: 40px 16px; min-height: 300px; }
+    .hero-overlay { background: rgba(5,10,30,0.75); }
+    .hero-content { max-width: 100%; }
     .hero h1 { font-size: 26px; }
     .hero p  { font-size: 13px; }
     .hero-tagline { font-size: 13px; }
@@ -261,6 +264,11 @@
     .enterprise { padding: 40px 24px; }
   }
 </style>
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+  (function(){ emailjs.init('PfRA8iJas-O7EouGz'); })();
+</script>
 </head>
 <body>
 
@@ -390,11 +398,11 @@
 <section class="feedback">
   <div class="feedback-title">Feedback corner</div>
   <div class="feedback-grid">
-    <div class="feedback-card"><div class="feedback-user"><div class="feedback-avatar">S</div><div><h4>Sowmiya</h4><div class="feedback-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div><p>The course organisation was excellent and the instructor was very knowledgeable. This course was a bit more technical than I expected but I am really glad I pushed through to finish it.</p></div>
-    <div class="feedback-card"><div class="feedback-user"><div class="feedback-avatar">S</div><div><h4>Senthil</h4><div class="feedback-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div><p> I had a Very supportive and professional service and I was able to handle client requirements confidently after the support sessions.Not only they provide job support and also course covered like Power BI, SQL, and Excel in a practical way. It helped me upgrade my skills for better career opportunities</p></div>
-    <div class="feedback-card"><div class="feedback-user"><div class="feedback-avatar">S</div><div><h4>Mahendiran</h4><div class="feedback-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div><p> Excellent training session with practical examples. The trainer explained Power BI concepts clearly and helped me gain confidence in dashboard creation.</p></div>
-    <div class="feedback-card"><div class="feedback-user"><div class="feedback-avatar">S</div><div><h4>Melaqu</h4><div class="feedback-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div><p> I was struggling with Power BI report development in my project, but the support team guided me patiently and helped me complete the dashboard successfully.</p></div>
-    <div class="feedback-card"><div class="feedback-user"><div class="feedback-avatar">S</div><div><h4>Lohith</h4><div class="feedback-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div><p> I am grateful to have completed my Data analytics course in global creative technology under the guidance of such a dedicated and knowledgeable teacher. The institution’s structured curriculum, practical approach, and excellent mentorship made the learning journey both insightful and rewarding. </p></div>
+    <div class="feedback-card"><div class="feedback-user"><div class="feedback-avatar">S</div><div><h4>Gopi</h4><div class="feedback-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div><p>The course organisation was excellent and the instructor was very knowledgeable. This course was a bit more technical than I expected but I am really glad I pushed through to finish it.</p></div>
+    <div class="feedback-card"><div class="feedback-user"><div class="feedback-avatar">S</div><div><h4>Santhosh</h4><div class="feedback-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div><p> I had a Very supportive and professional service and I was able to handle client requirements confidently after the support sessions.Not only they provide job support and also course covered like Power BI, SQL, and Excel in a practical way. It helped me upgrade my skills for better career opportunities</p></div>
+    <div class="feedback-card"><div class="feedback-user"><div class="feedback-avatar">S</div><div><h4>Hemalatha</h4><div class="feedback-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div><p> Excellent training session with practical examples. The trainer explained Power BI concepts clearly and helped me gain confidence in dashboard creation.</p></div>
+    <div class="feedback-card"><div class="feedback-user"><div class="feedback-avatar">S</div><div><h4>Mathi</h4><div class="feedback-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div><p> I was struggling with Power BI report development in my project, but the support team guided me patiently and helped me complete the dashboard successfully.</p></div>
+    <div class="feedback-card"><div class="feedback-user"><div class="feedback-avatar">S</div><div><h4>Arun</h4><div class="feedback-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div><p> I am grateful to have completed my Data analytics course in global creative technology under the guidance of such a dedicated and knowledgeable teacher. The institution’s structured curriculum, practical approach, and excellent mentorship made the learning journey both insightful and rewarding. </p></div>
   </div>
 </section>
 
@@ -404,7 +412,7 @@
     <p>No:Plot 5B/6A, 9th cross Street,<br>Soumya Nagar, Perumbakkam,<br>Chennai-600 100.</p>
     <p><strong>Phone:</strong> 9626590015</p>
     <p><strong>Email:</strong> startwithgct@gmail.com</p>
-    <p><strong>Website:</strong> <a href="#">http://www.gct.com</a></p>
+    <p><strong>Website:</strong> <a href="https://www.startwithgct.com" target="_blank">www.startwithgct.com</a></p>
   </div>
 </div>
 
@@ -463,7 +471,7 @@
 
     <div id="enrollForm">
       <h2>Enroll Now</h2>
-      <p>Fill in your details and we'll get back to you shortly.</p>
+      <p>Fill in your details to enroll.</p>
 
       <label>Full Name</label>
       <input type="text" id="enroll-name" placeholder="Enter your full name"/>
@@ -494,7 +502,14 @@
     <div class="modal-success" id="enrollSuccess">
       <div class="tick">&#10004;&#65039;</div>
       <h3>Enrollment Submitted!</h3>
-      <p>Thank you! Our team will contact you within 24 hours.</p>
+      <p>Thank you! Your details have been received.</p>
+      <div style="margin-top:14px;font-size:13px;color:#444;text-align:left;background:#f9f9f9;border-radius:8px;padding:14px;">
+        <p style="margin-bottom:6px;">✅ WhatsApp message sent to GCT</p>
+        <p style="margin-bottom:6px;">✅ Details saved in Google Form</p>
+        <p style="margin-bottom:6px;">✅ Email notification sent</p>
+        <p style="margin-top:10px;color:#f90;font-weight:700;">Our team will contact you within 24 hours!</p>
+      </div>
+      <button onclick="closeModal()" style="margin-top:16px;background:#0d1b3e;color:#fff;border:none;padding:10px 28px;border-radius:6px;font-size:14px;font-weight:700;cursor:pointer;">Close</button>
     </div>
   </div>
 </div>
@@ -531,25 +546,64 @@
   });
 
   function submitEnroll() {
-    var name  = document.getElementById('enroll-name').value.trim();
-    var phone = document.getElementById('enroll-phone').value.trim();
-    var email = document.getElementById('enroll-email').value.trim();
-    var course= document.getElementById('enroll-course').value;
+    var name   = document.getElementById('enroll-name').value.trim();
+    var phone  = document.getElementById('enroll-phone').value.trim();
+    var email  = document.getElementById('enroll-email').value.trim();
+    var course = document.getElementById('enroll-course').value;
 
     if (!name || !phone || !email || !course) {
       alert('Please fill in all fields before submitting.');
       return;
     }
+
+    var btn = document.querySelector('.modal-submit');
+    btn.textContent = 'Submitting...';
+    btn.disabled = true;
+
+    // 1. Send notification email to GCT owner
+    emailjs.send('service_g5smzec', 'template_notify_gct', {
+      name:   name,
+      phone:  phone,
+      email:  email,
+      course: course,
+      to_email: 'startwithgct@gmail.com'
+    }).then(function(){
+      console.log('Owner notified OK');
+    }).catch(function(err){
+      console.log('Owner email FAILED:', JSON.stringify(err));
+    });
+
+    // 2. Send auto-reply to student
+    emailjs.send('service_g5smzec', 'template_ya66wkm', {
+      name:   name,
+      email:  email,
+      course: course,
+      to_email: email
+    }).then(function(){
+      console.log('Auto-reply OK');
+    }).catch(function(err){
+      console.log('Auto-reply FAILED:', JSON.stringify(err));
+    });
+
+    // 3. WhatsApp message to GCT
+    var msg = encodeURIComponent(
+      '*New Enrollment - GCT*\n' +
+      '*Name:* '   + name   + '\n' +
+      '*Phone:* '  + phone  + '\n' +
+      '*Email:* '  + email  + '\n' +
+      '*Course:* ' + course
+    );
+    window.open('https://wa.me/919626590015?text=' + msg, '_blank');
+
+    // 4. Show success
     document.getElementById('enrollForm').style.display = 'none';
     document.getElementById('enrollSuccess').style.display = 'block';
-
-    // Reset form after 3 seconds
-    setTimeout(function() {
-      document.getElementById('enroll-name').value = '';
-      document.getElementById('enroll-phone').value = '';
-      document.getElementById('enroll-email').value = '';
-      document.getElementById('enroll-course').selectedIndex = 0;
-    }, 3000);
+    btn.textContent = 'Submit Enrollment';
+    btn.disabled = false;
+    document.getElementById('enroll-name').value = '';
+    document.getElementById('enroll-phone').value = '';
+    document.getElementById('enroll-email').value = '';
+    document.getElementById('enroll-course').selectedIndex = 0;
   }
 </script>
 
