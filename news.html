@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News - Global Creative Technology</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #222;
+    }
+
+    /* HEADER */
+    header {
+      background: #000;
+      padding: 15px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .logo {
+      color: #fff;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .logo span { color: #f90; }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 12px;
+      font-size: 15px;
+      font-weight: bold;
+    }
+    nav a:hover { color: #f90; }
+
+    /* MAIN */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 50px 20px;
+    }
+    h1 {
+      font-size: 36px;
+      color: #0d1b3e;
+      margin-bottom: 36px;
+      text-align: center;
+    }
+    .news-box {
+      background: #fff;
+      border-radius: 10px;
+      padding: 28px 24px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.09);
+      margin-bottom: 20px;
+    }
+    .news-box h2 {
+      font-size: 18px;
+      color: #0d1b3e;
+      margin-bottom: 12px;
+      border-left: 4px solid #f90;
+      padding-left: 10px;
+    }
+    .news-box p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.8;
+      margin-bottom: 8px;
+    }
+    .news-box p:last-child { margin-bottom: 0; }
+    .btn-wrap { text-align: center; margin-top: 10px; }
+    .back-btn {
+      display: inline-block;
+      background: #000;
+      color: #fff;
+      padding: 12px 28px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+    .back-btn:hover { background: #f90; }
+
+    /* MOBILE */
+    @media (max-width: 580px) {
+      header { padding: 12px 16px; }
+      nav a  { margin: 0 8px; font-size: 13px; }
+      h1     { font-size: 26px; }
+      .container { padding: 30px 16px; }
+      .news-box { padding: 20px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">Global <span>Creative</span> Technology</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="Courses.html">Courses</a>
+    <a href="Service.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h1>Latest News</h1>
+
+  <div class="news-box">
+    <h2>New Power BI Batch Started</h2>
+    <p>Global Creative Technology has started a new Power BI batch with live projects and real-time dashboard training. New batches start every month.</p>
+  </div>
+
+  <div class="news-box">
+    <h2>Interview Support Available</h2>
+    <p>We provide technical interview support for SQL, Tableau, Power BI, Azure, and Databricks technologies.</p>
+    <p>• New Power BI and SQL batches start every month with live project training.</p>
+    <p>• Interview preparation sessions and mock interviews now available for Data Analyst and BI Developer roles.</p>
+    <p>• Weekend and weekday online classes available for working professionals.</p>
+    <p>• Real-time job support and certification guidance provided for freshers and employees.</p>
+  </div>
+
+  <div class="btn-wrap">
+    <a class="back-btn" href="index.html">Back To Home</a>
+  </div>
+</div>
+
+</body>
+</html>

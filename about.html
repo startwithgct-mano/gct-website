@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Global Creative Technology</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #222;
+    }
+
+    /* HEADER */
+    header {
+      background: #000;
+      padding: 15px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .logo {
+      color: #fff;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .logo span { color: #f90; }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 12px;
+      font-size: 15px;
+      font-weight: bold;
+    }
+    nav a:hover { color: #f90; }
+
+    /* MAIN */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 50px 20px;
+    }
+    h1 {
+      font-size: 36px;
+      margin-bottom: 30px;
+      text-align: center;
+      color: #0d1b3e;
+    }
+    .about-card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.1);
+      margin-bottom: 24px;
+    }
+    .about-card h2 {
+      font-size: 20px;
+      color: #0d1b3e;
+      margin-bottom: 12px;
+      border-left: 4px solid #f90;
+      padding-left: 10px;
+    }
+    .about-card p {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #444;
+    }
+    .back-btn {
+      display: inline-block;
+      margin-top: 10px;
+      background: #000;
+      color: #fff;
+      padding: 12px 28px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+    .back-btn:hover { background: #f90; }
+    .btn-wrap { text-align: center; margin-top: 10px; }
+
+    /* MOBILE */
+    @media (max-width: 600px) {
+      header { padding: 12px 16px; }
+      nav a  { margin: 0 8px; font-size: 13px; }
+      h1     { font-size: 26px; }
+      .container { padding: 30px 16px; }
+      .about-card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">Global <span>Creative</span> Technology</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="Courses.html">Courses</a>
+    <a href="Service.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h1>About Us</h1>
+
+  <div class="about-card">
+    <h2>Who We Are</h2>
+    <p>Global Creative Technology is a professional learning and career support platform focused on helping students, freshers, and working professionals upgrade their technical skills with real-time industry knowledge.</p>
+  </div>
+
+  <div class="about-card">
+    <h2>What We Offer</h2>
+    <p>We provide high-quality training in Power BI, SQL, Tableau, Azure, Databricks, Excel, and Data Analytics through practical sessions, live projects, and interactive learning methods.</p>
+  </div>
+
+  <div class="about-card">
+    <h2>Our Mission</h2>
+    <p>Our mission is to deliver professional knowledge, career guidance, interview preparation, and reliable job support to help learners achieve success in the IT and analytics industry.</p>
+  </div>
+
+  <div class="btn-wrap">
+    <a class="back-btn" href="index.html">Back to Home</a>
+  </div>
+</div>
+
+</body>
+</html>
