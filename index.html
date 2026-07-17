@@ -412,7 +412,7 @@
     <p>No:Plot 5B/6A, 9th cross Street,<br>Soumya Nagar, Perumbakkam,<br>Chennai-600 100.</p>
     <p><strong>Phone:</strong> 9626590015</p>
     <p><strong>Email:</strong> startwithgct@gmail.com</p>
-    <p><strong>Website:</strong> <a href="https://www.startwithgct.com" target="_blank">www.startwithgct.com</a></p>
+    <p><strong>Website:</strong> <a href="#">http://www.gct.com</a></p>
   </div>
 </div>
 
@@ -562,11 +562,13 @@
 
     // 1. Send notification email to GCT owner
     emailjs.send('service_g5smzec', 'template_notify_gct', {
-      name:   name,
-      phone:  phone,
-      email:  email,
-      course: course,
-      to_email: 'startwithgct@gmail.com'
+      name:          name,
+      phone:         phone,
+      email:         email,
+      course:        course,
+      student_name:  name,
+      student_phone: phone,
+      student_email: email
     }).then(function(){
       console.log('Owner notified OK');
     }).catch(function(err){
@@ -575,10 +577,12 @@
 
     // 2. Send auto-reply to student
     emailjs.send('service_g5smzec', 'template_ya66wkm', {
-      name:   name,
-      email:  email,
-      course: course,
-      to_email: email
+      name:          name,
+      email:         email,
+      course:        course,
+      student_name:  name,
+      student_email: email,
+      to_email:      email
     }).then(function(){
       console.log('Auto-reply OK');
     }).catch(function(err){
@@ -586,13 +590,11 @@
     });
 
     // 3. WhatsApp message to GCT
-    var msg = encodeURIComponent(
-      '*New Enrollment - GCT*\n' +
-      '*Name:* '   + name   + '\n' +
-      '*Phone:* '  + phone  + '\n' +
-      '*Email:* '  + email  + '\n' +
-      '*Course:* ' + course
-    );
+    var msg = '🎓 *New Enrollment - GCT*%0A' +
+              '👤 *Name:* '   + encodeURIComponent(name)   + '%0A' +
+              '📞 *Phone:* '  + encodeURIComponent(phone)  + '%0A' +
+              '📧 *Email:* '  + encodeURIComponent(email)  + '%0A' +
+              '📚 *Course:* ' + encodeURIComponent(course);
     window.open('https://wa.me/919626590015?text=' + msg, '_blank');
 
     // 4. Show success
